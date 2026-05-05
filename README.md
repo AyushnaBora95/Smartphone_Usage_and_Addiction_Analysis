@@ -92,6 +92,3 @@ Both produce nearly identical results. Entropy wins slightly on this
 dataset and produces a simpler tree. Gini is faster to compute
 (no logarithm), so for larger datasets Gini would be preferred.
 
----
-
-| Final Report | 10 | Excel report with all sections |
